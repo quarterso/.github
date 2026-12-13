@@ -1,7 +1,6 @@
 # Code of conduct
 
-Quarter is built in the open for people who write money software. Be the kind of person you would want reviewing
-your code.
+Quarter is built in the open. Be the kind of person you would want reviewing your code.
 
 - Be kind and assume good intent. Disagree about the work, never about the person.
 - Say what you checked. "I ran it and it failed on line 12" helps more than "it doesn't work".
