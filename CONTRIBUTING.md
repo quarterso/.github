@@ -3,14 +3,15 @@
 Thanks for helping. This is the default guide for every Quarter repository. A repository with its own
 CONTRIBUTING.md adds its build and test steps there; follow that file first.
 
-- **Questions, ideas and "how do I"** go to [Discussions](https://github.com/quarterso/quarter/discussions).
+- **Questions, ideas and "how do I"** go to hello@quarterfi.com.
 - **Bugs and concrete feature requests** are issues. Issues labelled **good first issue** are small, well scoped and
   a good way in.
 - **Security problems** never go in a public issue. See [SECURITY.md](SECURITY.md).
 
 Everyone here follows the [code of conduct](CODE_OF_CONDUCT.md).
 
-Never attach a real bank file, account number or customer name to an issue or pull request. Use synthetic files.
+Never attach a company's drawings, logs, firmware or customer names to an issue or pull request. Make up a small file
+that shows the problem instead.
 
 ## Code rules
 
