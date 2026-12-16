@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something reads, checks or verifies wrong
+about: A file is read wrong, or a number or check is wrong
 labels: bug
 ---
 
@@ -8,7 +8,7 @@ labels: bug
 
 **What happened, and what you expected.** Paste the output.
 
-**A file that shows it.** Synthetic only: never attach a real bank file, account number or customer name. If you
-cannot make a synthetic file, describe the layout (format, columns, the line that fails) instead.
+**A file that shows it.** Made up only: never attach a company's drawings, logs, firmware or customer names. If you
+cannot make one up, describe the file instead (format, the program that wrote it, the line that fails).
 
-**Your system.** OS and the tool's version.
+**Your system.** OS and the app's version.
