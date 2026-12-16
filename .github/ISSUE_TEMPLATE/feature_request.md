@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: A format to read, a check to add, a tool to build
+about: A file format to read, a check to add, a job an app should do
 labels: enhancement
 ---
 
@@ -8,4 +8,4 @@ labels: enhancement
 
 **What you do today instead** (a spreadsheet, a script, nothing).
 
-**Which tool it belongs to,** or say it is something new.
+**Which app it belongs to** (Voltage, Pilot, Statics, Entropy, Kernel, Control), or say it is something new.
